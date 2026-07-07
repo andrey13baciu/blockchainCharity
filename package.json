@@ -1,0 +1,20 @@
+{
+  "name": "blockchain-charity",
+  "version": "1.0.0",
+  "description": "Kickstarter-style charity crowdfunding platform on EVM with USDC donations, KYC gating and milestone-based fund release",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:localhost": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:polygon": "hardhat run scripts/deploy.js --network polygon"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.26.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0"
+  }
+}
